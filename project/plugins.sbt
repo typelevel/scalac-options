@@ -1,3 +1,3 @@
 addSbtPlugin("org.typelevel" % "sbt-typelevel"      % "0.8.8")
 addSbtPlugin("org.typelevel" % "sbt-typelevel-site" % "0.8.8")
-addSbtPlugin("org.scala-js"  % "sbt-scalajs"        % "1.22.0")
+addSbtPlugin("org.scala-js"  % "sbt-scalajs"        % "1.23.0")
